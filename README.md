@@ -12,8 +12,11 @@ Plateforme web de partage de fichiers médicaux dédiée aux radiologues et méd
 - **Stack technique** : PHP, MySQL, HTML/CSS, JavaScript
 
 ## Captures d'écran
-![Page de connexion](screenshots/login.png)
-![Tableau de bord](screenshots/dashboard.png)
+
+![Connexion](connexion.png)
+![Inscription](Register.png)
+![Tableau de bord Médecin](dashboard%20medecin.png)
+![Tableau de bord Radiologue](dashboard%20radiologue.png)
 
 ## Installation en local
 1. Cloner le dépôt : `git clone https://github.com/Mariem-dex/RadioMed.git`
